@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage
+    x:Class="TaskRoster.Pages.TeamsPage"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    Title="Teams">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="16,20" Spacing="14">
+
+            <Grid ColumnDefinitions="*,Auto">
+                <Label Text="Employee Directory"
+                       Style="{StaticResource PageTitle}" />
+                <Button Grid.Column="1"
+                        Text="🔔"
+                        WidthRequest="44"
+                        HeightRequest="44"
+                        CornerRadius="22"
+                        BackgroundColor="White"
+                        Clicked="OnNotificationClicked" />
+            </Grid>
+
+            <Grid ColumnDefinitions="*,Auto" ColumnSpacing="10">
+                <Entry Placeholder="Search employees..." />
+                <Button Grid.Column="1"
+                        Text="⚥"
+                        WidthRequest="44"
+                        HeightRequest="44"
+                        BackgroundColor="{StaticResource AccentBlue}"
+                        TextColor="White"
+                        CornerRadius="10" />
+            </Grid>
+
+            <Label Text="Team Members (3)"
+                   Style="{StaticResource SectionTitle}" />
+
+            <Frame Style="{StaticResource CardFrame}">
+                <VerticalStackLayout Spacing="10">
+                    <Grid ColumnDefinitions="Auto,*">
+                        <Frame WidthRequest="44" HeightRequest="44" CornerRadius="22" BackgroundColor="#DDE7FF" Padding="0" HasShadow="False">
+                            <Label Text="J"
+                                   HorizontalOptions="Center"
+                                   VerticalOptions="Center"
+                                   FontAttributes="Bold"
+                                   TextColor="{StaticResource AccentBlue}" />
+                        </Frame>
+                        <VerticalStackLayout Grid.Column="1" Margin="12,0,0,0" Spacing="2">
+                            <Label Text="John Smith" FontAttributes="Bold" />
+                            <Label Text="john@company.com" Style="{StaticResource SmallMuted}" />
+                        </VerticalStackLayout>
+                    </Grid>
+
+                    <HorizontalStackLayout Spacing="8">
+                        <Border Stroke="{StaticResource BorderColor}" BackgroundColor="{StaticResource LightBlue}" StrokeShape="RoundRectangle 12" Padding="8,4">
+                            <Label Text="cashier" FontSize="11" TextColor="{StaticResource AccentBlue}" />
+                        </Border>
+                        <Border Stroke="{StaticResource BorderColor}" BackgroundColor="{StaticResource LightPurple}" StrokeShape="RoundRectangle 12" Padding="8,4">
+                            <Label Text="customer service" FontSize="11" TextColor="{StaticResource AccentPurple}" />
+                        </Border>
+                    </HorizontalStackLayout>
+
+                    <VerticalStackLayout Spacing="6">
+                        <Label Text="Availability" Style="{StaticResource SmallMuted}" />
+                        <HorizontalStackLayout Spacing="6">
+                            <Border BackgroundColor="{StaticResource LightGreen}" Stroke="{StaticResource LightGreen}" StrokeShape="RoundRectangle 8" Padding="8,4">
+                                <Label Text="M" FontSize="11" />
+                            </Border>
+                            <Border BackgroundColor="{StaticResource LightGreen}" Stroke="{StaticResource LightGreen}" StrokeShape="RoundRectangle 8" Padding="8,4">
+                                <Label Text="T" FontSize="11" />
+                            </Border>
+                            <Border BackgroundColor="{StaticResource LightGreen}" Stroke="{StaticResource LightGreen}" StrokeShape="RoundRectangle 8" Padding="8,4">
+                                <Label Text="W" FontSize="11" />
+                            </Border>
+                            <Border BackgroundColor="#F3F4F6" Stroke="#F3F4F6" StrokeShape="RoundRectangle 8" Padding="8,4">
+                                <Label Text="T" FontSize="11" />
+                            </Border>
+                            <Border BackgroundColor="#F3F4F6" Stroke="#F3F4F6" StrokeShape="RoundRectangle 8" Padding="8,4">
+                                <Label Text="F" FontSize="11" />
+                            </Border>
+                        </HorizontalStackLayout>
+                    </VerticalStackLayout>
+
+                    <Label Text="Max hours: 24/week"
+                           Style="{StaticResource SmallMuted}" />
+                </VerticalStackLayout>
+            </Frame>
+
+            <Frame Style="{StaticResource CardFrame}">
+                <VerticalStackLayout Spacing="10">
+                    <Grid ColumnDefinitions="Auto,*">
+                        <Frame WidthRequest="44" HeightRequest="44" CornerRadius="22" BackgroundColor="#FFE5E5" Padding="0" HasShadow="False">
+                            <Label Text="S"
+                                   HorizontalOptions="Center"
+                                   VerticalOptions="Center"
+                                   FontAttributes="Bold"
+                                   TextColor="{StaticResource Danger}" />
+                        </Frame>
+                        <VerticalStackLayout Grid.Column="1" Margin="12,0,0,0" Spacing="2">
+                            <Label Text="Sarah Miller" FontAttributes="Bold" />
+                            <Label Text="sarah@company.com" Style="{StaticResource SmallMuted}" />
+                        </VerticalStackLayout>
+                    </Grid>
+
+                    <HorizontalStackLayout Spacing="8">
+                        <Border Stroke="{StaticResource BorderColor}" BackgroundColor="{StaticResource LightBlue}" StrokeShape="RoundRectangle 12" Padding="8,4">
+                            <Label Text="lead" FontSize="11" TextColor="{StaticResource AccentBlue}" />
+                        </Border>
+                        <Border Stroke="{StaticResource BorderColor}" BackgroundColor="{StaticResource LightYellow}" StrokeShape="RoundRectangle 12" Padding="8,4">
+                            <Label Text="trainer" FontSize="11" TextColor="{StaticResource AccentYellow}" />
+                        </Border>
+                    </HorizontalStackLayout>
+
+                    <VerticalStackLayout Spacing="6">
+                        <Label Text="Availability" Style="{StaticResource SmallMuted}" />
+                        <HorizontalStackLayout Spacing="6">
+                            <Border BackgroundColor="#F3F4F6" Stroke="#F3F4F6" StrokeShape="RoundRectangle 8" Padding="8,4">
+                                <Label Text="M" FontSize="11" />
+                            </Border>
+                            <Border BackgroundColor="{StaticResource LightGreen}" Stroke="{StaticResource LightGreen}" StrokeShape="RoundRectangle 8" Padding="8,4">
+                                <Label Text="T" FontSize="11" />
+                            </Border>
+                            <Border BackgroundColor="{StaticResource LightGreen}" Stroke="{StaticResource LightGreen}" StrokeShape="RoundRectangle 8" Padding="8,4">
+                                <Label Text="W" FontSize="11" />
+                            </Border>
+                            <Border BackgroundColor="{StaticResource LightGreen}" Stroke="{StaticResource LightGreen}" StrokeShape="RoundRectangle 8" Padding="8,4">
+                                <Label Text="T" FontSize="11" />
+                            </Border>
+                            <Border BackgroundColor="#F3F4F6" Stroke="#F3F4F6" StrokeShape="RoundRectangle 8" Padding="8,4">
+                                <Label Text="F" FontSize="11" />
+                            </Border>
+                        </HorizontalStackLayout>
+                    </VerticalStackLayout>
+
+                    <Label Text="Max hours: 30/week"
+                           Style="{StaticResource SmallMuted}" />
+                </VerticalStackLayout>
+            </Frame>
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

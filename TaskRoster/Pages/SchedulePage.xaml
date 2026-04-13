@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage
+    x:Class="TaskRoster.Pages.SchedulePage"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    Title="Schedule">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="16,20" Spacing="14">
+
+            <Grid ColumnDefinitions="*,Auto">
+                <Label Text="Schedule Editor"
+                       Style="{StaticResource PageTitle}" />
+                <Button Grid.Column="1"
+                        Text="🔔"
+                        WidthRequest="44"
+                        HeightRequest="44"
+                        CornerRadius="22"
+                        BackgroundColor="White"
+                        Clicked="OnNotificationClicked" />
+            </Grid>
+
+            <Frame Style="{StaticResource CardFrame}">
+                <Grid ColumnDefinitions="Auto,*,Auto" VerticalOptions="Center">
+                    <Button Text="‹"
+                            BackgroundColor="Transparent"
+                            TextColor="{StaticResource TextPrimary}" />
+                    <Label Grid.Column="1"
+                           Text="Sep 14 - Sep 20"
+                           HorizontalOptions="Center"
+                           FontAttributes="Bold"
+                           VerticalTextAlignment="Center" />
+                    <Button Grid.Column="2"
+                            Text="›"
+                            BackgroundColor="Transparent"
+                            TextColor="{StaticResource TextPrimary}" />
+                </Grid>
+            </Frame>
+
+            <Grid ColumnDefinitions="*,*" ColumnSpacing="10">
+                <Button Text="+ Add Shift"
+                        Style="{StaticResource SecondaryButton}" />
+                <Button Grid.Column="1"
+                        Text="+ Auto Assign"
+                        Style="{StaticResource PrimaryButton}" />
+            </Grid>
+
+            <Frame Style="{StaticResource CardFrame}">
+                <Grid RowDefinitions="Auto,Auto,Auto"
+                      ColumnDefinitions="70,1*,1*,1*,1*,1*,1*"
+                      RowSpacing="12"
+                      ColumnSpacing="8">
+
+                    <Label Text="" />
+                    <Label Grid.Column="1" Text="Sun" HorizontalTextAlignment="Center" Style="{StaticResource SmallMuted}" />
+                    <Label Grid.Column="2" Text="Mon" HorizontalTextAlignment="Center" Style="{StaticResource SmallMuted}" />
+                    <Label Grid.Column="3" Text="Tue" HorizontalTextAlignment="Center" Style="{StaticResource SmallMuted}" />
+                    <Label Grid.Column="4" Text="Wed" HorizontalTextAlignment="Center" Style="{StaticResource SmallMuted}" />
+                    <Label Grid.Column="5" Text="Thu" HorizontalTextAlignment="Center" Style="{StaticResource SmallMuted}" />
+                    <Label Grid.Column="6" Text="Fri" HorizontalTextAlignment="Center" Style="{StaticResource SmallMuted}" />
+
+                    <Label Grid.Row="1" Text="9 AM" Style="{StaticResource SmallMuted}" />
+                    <Border Grid.Row="1" Grid.Column="1" Stroke="{StaticResource BorderColor}" StrokeShape="RoundRectangle 8" Padding="8">
+                        <Label Text="+ Add" HorizontalTextAlignment="Center" />
+                    </Border>
+                    <Border Grid.Row="1" Grid.Column="2" Stroke="{StaticResource BorderColor}" StrokeShape="RoundRectangle 8" Padding="8" BackgroundColor="{StaticResource LightBlue}">
+                        <Label Text="John" HorizontalTextAlignment="Center" TextColor="{StaticResource AccentBlue}" />
+                    </Border>
+                    <Border Grid.Row="1" Grid.Column="3" Stroke="{StaticResource BorderColor}" StrokeShape="RoundRectangle 8" Padding="8">
+                        <Label Text="+ Add" HorizontalTextAlignment="Center" />
+                    </Border>
+                    <Border Grid.Row="1" Grid.Column="4" Stroke="{StaticResource BorderColor}" StrokeShape="RoundRectangle 8" Padding="8">
+                        <Label Text="+ Add" HorizontalTextAlignment="Center" />
+                    </Border>
+                    <Border Grid.Row="1" Grid.Column="5" Stroke="{StaticResource BorderColor}" StrokeShape="RoundRectangle 8" Padding="8">
+                        <Label Text="+ Add" HorizontalTextAlignment="Center" />
+                    </Border>
+                    <Border Grid.Row="1" Grid.Column="6" Stroke="{StaticResource BorderColor}" StrokeShape="RoundRectangle 8" Padding="8">
+                        <Label Text="+ Add" HorizontalTextAlignment="Center" />
+                    </Border>
+
+                    <Label Grid.Row="2" Text="1 PM" Style="{StaticResource SmallMuted}" />
+                    <Border Grid.Row="2" Grid.Column="1" Stroke="{StaticResource BorderColor}" StrokeShape="RoundRectangle 8" Padding="8">
+                        <Label Text="+ Add" HorizontalTextAlignment="Center" />
+                    </Border>
+                    <Border Grid.Row="2" Grid.Column="2" Stroke="{StaticResource BorderColor}" StrokeShape="RoundRectangle 8" Padding="8">
+                        <Label Text="+ Add" HorizontalTextAlignment="Center" />
+                    </Border>
+                    <Border Grid.Row="2" Grid.Column="3" Stroke="{StaticResource BorderColor}" StrokeShape="RoundRectangle 8" Padding="8">
+                        <Label Text="+ Add" HorizontalTextAlignment="Center" />
+                    </Border>
+                    <Border Grid.Row="2" Grid.Column="4" Stroke="{StaticResource BorderColor}" StrokeShape="RoundRectangle 8" Padding="8">
+                        <Label Text="+ Add" HorizontalTextAlignment="Center" />
+                    </Border>
+                    <Border Grid.Row="2" Grid.Column="5" Stroke="{StaticResource BorderColor}" StrokeShape="RoundRectangle 8" Padding="8">
+                        <Label Text="+ Add" HorizontalTextAlignment="Center" />
+                    </Border>
+                    <Border Grid.Row="2" Grid.Column="6" Stroke="{StaticResource BorderColor}" StrokeShape="RoundRectangle 8" Padding="8">
+                        <Label Text="+ Add" HorizontalTextAlignment="Center" />
+                    </Border>
+
+                </Grid>
+            </Frame>
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

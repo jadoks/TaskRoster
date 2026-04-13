@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage
+    x:Class="TaskRoster.Pages.SignUpPage"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    Title="Sign Up">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="30,40,30,30" Spacing="12">
+
+            <VerticalStackLayout Spacing="4">
+                <Label Text="TaskRoster"
+                       FontSize="34"
+                       FontAttributes="Bold"
+                       TextColor="{StaticResource Primary}" />
+                <Label Text="Create your Account"
+                       FontSize="14"
+                       TextColor="{StaticResource TextSecondary}" />
+            </VerticalStackLayout>
+
+            <Entry Placeholder="Email" Keyboard="Email" />
+            <Entry Placeholder="First Name" />
+            <Entry Placeholder="Last Name" />
+            <Entry Placeholder="Password" IsPassword="True" />
+
+            <Label Text="Select your role"
+                   FontSize="12"
+                   TextColor="{StaticResource TextSecondary}" />
+
+            <Grid ColumnDefinitions="*,*" ColumnSpacing="10">
+                <Button Grid.Column="0"
+                        Text="Manager"
+                        Style="{StaticResource SecondaryButton}" />
+                <Button Grid.Column="1"
+                        Text="Employee"
+                        Style="{StaticResource SecondaryButton}" />
+            </Grid>
+
+            <Button Text="Register"
+                    Style="{StaticResource PrimaryButton}"
+                    Clicked="OnRegisterClicked" />
+
+            <HorizontalStackLayout HorizontalOptions="Center" Spacing="6">
+                <Label Text="Already have an account?"
+                       TextColor="{StaticResource TextSecondary}" />
+                <Label Text="Login"
+                       TextColor="{StaticResource Primary}">
+                    <Label.GestureRecognizers>
+                        <TapGestureRecognizer Tapped="OnLoginTapped" />
+                    </Label.GestureRecognizers>
+                </Label>
+            </HorizontalStackLayout>
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

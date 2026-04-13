@@ -1,0 +1,137 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage
+    x:Class="TaskRoster.Pages.ManagerDashboardPage"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    Title="Dashboard">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="16,20" Spacing="14">
+
+            <Grid ColumnDefinitions="*,Auto">
+                <VerticalStackLayout Spacing="2">
+                    <Label Text="Manager Dashboard"
+                           Style="{StaticResource PageTitle}" />
+                    <Label Text="Tue, Sep 16"
+                           Style="{StaticResource SmallMuted}" />
+                </VerticalStackLayout>
+
+                <Button Grid.Column="1"
+                        Text="🔔"
+                        WidthRequest="44"
+                        HeightRequest="44"
+                        CornerRadius="22"
+                        BackgroundColor="White"
+                        TextColor="{StaticResource TextPrimary}"
+                        Clicked="OnNotificationClicked" />
+            </Grid>
+
+            <Frame Style="{StaticResource CardFrame}">
+                <Grid ColumnDefinitions="*,Auto" VerticalOptions="Center">
+                    <VerticalStackLayout Spacing="2">
+                        <Label Text="Today"
+                               FontSize="12"
+                               TextColor="{StaticResource AccentBlue}" />
+                        <Label Text="Overview"
+                               FontSize="18"
+                               FontAttributes="Bold"
+                               TextColor="{StaticResource TextPrimary}" />
+                    </VerticalStackLayout>
+
+                    <Border Grid.Column="1"
+                            StrokeShape="RoundRectangle 16"
+                            BackgroundColor="{StaticResource LightBlue}"
+                            Stroke="{StaticResource LightBlue}"
+                            Padding="10,4">
+                        <Label Text="Today"
+                               FontSize="11"
+                               TextColor="{StaticResource AccentBlue}" />
+                    </Border>
+                </Grid>
+            </Frame>
+
+            <Grid ColumnDefinitions="*,*" RowDefinitions="Auto,Auto" ColumnSpacing="12" RowSpacing="12">
+
+                <Frame Grid.Row="0" Grid.Column="0" Style="{StaticResource CardFrame}">
+                    <VerticalStackLayout Spacing="6">
+                        <Label Text="On Duty"
+                               Style="{StaticResource SmallMuted}" />
+                        <Label Text="2"
+                               FontSize="24"
+                               FontAttributes="Bold" />
+                    </VerticalStackLayout>
+                </Frame>
+
+                <Frame Grid.Row="0" Grid.Column="1" Style="{StaticResource CardFrame}">
+                    <VerticalStackLayout Spacing="6">
+                        <Label Text="Unassigned"
+                               Style="{StaticResource SmallMuted}" />
+                        <Label Text="0"
+                               FontSize="24"
+                               FontAttributes="Bold" />
+                    </VerticalStackLayout>
+                </Frame>
+
+                <Frame Grid.Row="1" Grid.Column="0" Style="{StaticResource CardFrame}">
+                    <VerticalStackLayout Spacing="6">
+                        <Label Text="Tasks Done"
+                               Style="{StaticResource SmallMuted}" />
+                        <Label Text="0/5"
+                               FontSize="24"
+                               FontAttributes="Bold" />
+                    </VerticalStackLayout>
+                </Frame>
+
+                <Frame Grid.Row="1" Grid.Column="1" Style="{StaticResource CardFrame}">
+                    <VerticalStackLayout Spacing="6">
+                        <Label Text="Staff Today"
+                               Style="{StaticResource SmallMuted}" />
+                        <Label Text="0"
+                               FontSize="24"
+                               FontAttributes="Bold" />
+                    </VerticalStackLayout>
+                </Frame>
+            </Grid>
+
+            <Label Text="Quick Actions"
+                   Style="{StaticResource SectionTitle}" />
+
+            <Grid ColumnDefinitions="*,*" ColumnSpacing="12">
+                <Frame Grid.Column="0" Style="{StaticResource CardFrame}">
+                    <VerticalStackLayout Spacing="6">
+                        <Label Text="Create Schedule"
+                               FontAttributes="Bold" />
+                        <Label Text="Add shifts for your team"
+                               Style="{StaticResource SmallMuted}" />
+                    </VerticalStackLayout>
+                </Frame>
+
+                <Frame Grid.Column="1" Style="{StaticResource CardFrame}">
+                    <VerticalStackLayout Spacing="6">
+                        <Label Text="Manage Team"
+                               FontAttributes="Bold" />
+                        <Label Text="Update roles and availability"
+                               Style="{StaticResource SmallMuted}" />
+                    </VerticalStackLayout>
+                </Frame>
+            </Grid>
+
+            <Label Text="Today's Schedule"
+                   Style="{StaticResource SectionTitle}" />
+
+            <Frame Style="{StaticResource CardFrame}">
+                <VerticalStackLayout Spacing="12">
+                    <Label Text="No shifts scheduled for today"
+                           HorizontalOptions="Center"
+                           TextColor="{StaticResource TextSecondary}" />
+
+                    <Button Text="Create Shift"
+                            HorizontalOptions="Center"
+                            WidthRequest="120"
+                            Style="{StaticResource PrimaryButton}" />
+                </VerticalStackLayout>
+            </Frame>
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

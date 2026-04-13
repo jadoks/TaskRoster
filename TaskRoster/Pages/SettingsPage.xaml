@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage
+    x:Class="TaskRoster.Pages.SettingsPage"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    Title="Settings">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="16,20" Spacing="14">
+
+            <Grid ColumnDefinitions="*,Auto">
+                <Label Text="Settings"
+                       Style="{StaticResource PageTitle}" />
+                <Button Grid.Column="1"
+                        Text="🔔"
+                        WidthRequest="44"
+                        HeightRequest="44"
+                        CornerRadius="22"
+                        BackgroundColor="White"
+                        Clicked="OnNotificationClicked" />
+            </Grid>
+
+            <Frame Style="{StaticResource CardFrame}">
+                <Grid ColumnDefinitions="Auto,*">
+                    <Frame WidthRequest="52"
+                           HeightRequest="52"
+                           CornerRadius="26"
+                           BackgroundColor="#E5E7EB"
+                           Padding="0"
+                           HasShadow="False">
+                        <Label Text="A"
+                               HorizontalOptions="Center"
+                               VerticalOptions="Center"
+                               FontAttributes="Bold"
+                               FontSize="18" />
+                    </Frame>
+
+                    <VerticalStackLayout Grid.Column="1" Margin="12,0,0,0" Spacing="2">
+                        <Label Text="Alex Johnson" FontAttributes="Bold" />
+                        <Label Text="alex@company.com" Style="{StaticResource SmallMuted}" />
+                        <Label Text="Manage Account"
+                               FontSize="12"
+                               TextColor="{StaticResource AccentBlue}" />
+                    </VerticalStackLayout>
+                </Grid>
+            </Frame>
+
+            <Label Text="Account"
+                   Style="{StaticResource SectionTitle}" />
+
+            <Frame Style="{StaticResource CardFrame}">
+                <Grid ColumnDefinitions="Auto,*,Auto">
+                    <Label Text="👤" FontSize="18" />
+                    <Label Grid.Column="1" Text="Edit Profile" VerticalTextAlignment="Center" Margin="10,0,0,0" />
+                    <Label Grid.Column="2" Text="›" VerticalTextAlignment
